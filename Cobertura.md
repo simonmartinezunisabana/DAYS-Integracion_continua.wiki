@@ -1,6 +1,7 @@
 # Cobertura
 
 ## Reporte JaCoCo
+<img width="959" height="434" alt="Captura de pantalla 2026-10-09 142312" src="https://github.com/user-attachments/assets/b6d5dd6e-d590-472c-836f-df09e4dd0bef" />
 <img width="959" height="160" alt="image" src="https://github.com/user-attachments/assets/b01a09c1-40ba-4000-9d45-aace32ca833b" />
 
 Reporte descargado del artefacto `reportes` y abierto en `target/site/jacoco/index.html`.

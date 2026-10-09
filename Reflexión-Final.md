@@ -12,7 +12,7 @@
 ## ¿Por qué el umbral se define en el `pom.xml` y no en el YAML?
 Porque el umbral es una regla de **calidad del proyecto**, no de la infraestructura de CI. En el `pom.xml` aplica igual al ejecutar `mvn verify` en mi máquina y en el runner: lo que pasa localmente pasa en CI y viceversa. También viaja con el código (versionado con él), no depende del proveedor (el mismo `pom.xml` funciona en GitHub Actions y GitLab CI) y se verifica automáticamente en lugar de "a ojo".
 
-## ¿Qué tendrían que agregarle a este pipeline para cumplir la entrega 3 del proyecto?
+## ¿Qué tendríamos que agregarle a este pipeline para cumplir la entrega 3 del proyecto?
 - Ejecutar también las **pruebas de integración** del Corte 2, además de las unitarias.
 - Un umbral de cobertura del dominio de **al menos 80 %** que haga fallar el build (este taller usa 80 %).
 - **Construcción de la imagen Docker** y su publicación.
@@ -23,4 +23,4 @@ Porque el umbral es una regla de **calidad del proyecto**, no de la infraestruct
 - Agregar el **badge de estado** del pipeline al README.
 
 ## Aprendizajes
-Ver el ciclo Red → Green reflejado en el historial de Actions hace visible el TDD para todo el equipo. Los tres tipos de rojo cuentan algo diferente cada uno y los logs permiten diagnosticarlos fácilmente. La rama protegida convierte el pipeline de un aviso en una regla: ya no depende de que alguien se acuerde de mirar el resultado.
+Ver el ciclo Red → Green reflejado en el historial de Actions hace visible el TDD para todo el equipo. Los tres tipos de rojo cuentan algo diferente cada uno y los logs permiten diagnosticarlos fácilmente. La rama protegida convierte el pipeline de un aviso a una regla: ya no depende de que alguien se acuerde de mirar el resultado.

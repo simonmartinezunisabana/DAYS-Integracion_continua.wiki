@@ -1,7 +1,7 @@
 # Cobertura
 
 ## Reporte JaCoCo
-[CAPTURA: `index.html` del artefacto `reportes` (ejecución en verde final)]
+<img width="959" height="160" alt="image" src="https://github.com/user-attachments/assets/b01a09c1-40ba-4000-9d45-aace32ca833b" />
 
 Reporte descargado del artefacto `reportes` y abierto en `target/site/jacoco/index.html`.
 

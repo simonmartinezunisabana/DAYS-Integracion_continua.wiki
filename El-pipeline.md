@@ -20,5 +20,5 @@ El archivo define un workflow llamado **CI** con un único job, `Build, pruebas 
 En el `pom.xml`, en la propiedad `jacoco.cobertura.minima = 0.80`, aplicada por el goal `jacoco:check` de la fase `verify`. No está en el YAML: así el resultado es el mismo en mi máquina y en el servidor de CI.
 
 <img width="589" height="292" alt="Captura de pantalla 2026-10-09 144400" src="https://github.com/user-attachments/assets/6539ec06-41f8-4007-9705-2039165e4168" />
-<img width="580" height="194" alt="Captura de pantalla 2026-10-09 144425" src="https://github.com/user-attachments/assets/583ffb49-600f-451b-b5c7-45748767da86" />
 <img width="577" height="239" alt="Captura de pantalla 2026-10-09 144417" src="https://github.com/user-attachments/assets/5c4bc108-39d1-440f-9630-c8b27e1243a7" />
+<img width="580" height="194" alt="Captura de pantalla 2026-10-09 144425" src="https://github.com/user-attachments/assets/583ffb49-600f-451b-b5c7-45748767da86" />

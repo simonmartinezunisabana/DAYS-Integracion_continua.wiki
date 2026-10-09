@@ -37,7 +37,7 @@ Ahora compila y las pruebas corren, pero fallan 4 de las 5 nuevas (`expected <3.
 | Indica | El código no existe | El código existe pero se comporta mal |
 
 ## Ejecución 4 — TDD: fase Green
-[CAPTURA: ejecución en verde del commit "implementa notaNecesariaTercerCorte (Green)"]
+<img width="959" height="509" alt="Captura de pantalla 2026-10-09 141609" src="https://github.com/user-attachments/assets/41bc0e79-05e5-4f35-8cb5-9f219e66eeec" />
 
 La implementación calcula `(3.0 − 0.3·corte1 − 0.3·corte2) / 0.4` con `BigDecimal`, redondeada hacia arriba a una décima (`RoundingMode.CEILING`). Lanza `IllegalStateException` si el resultado supera 5.0 y valida las entradas igual que `calcularDefinitiva`.
 

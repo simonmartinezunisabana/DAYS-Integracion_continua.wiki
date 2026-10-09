@@ -40,10 +40,3 @@ Simón Martínez	[simonmaga@unisabana.edu.co](mailto:simonmaga@unisabana.edu.co)
 Propósito
 
 Configurar un pipeline de Integración Continua con GitHub Actions sobre un proyecto Java + Maven que, en cada commit, compila, ejecuta las pruebas (JUnit), verifica una cobertura mínima del 80 % con JaCoCo y publica los reportes. Además, la rama main queda protegida con un ruleset: ningún cambio llega a main sin Pull Request y sin el pipeline en verde.
-
-Contenido
-[El pipeline](https://github.com/simonmartinezunisabana/DAYS-Integracion_continua/wiki/El-pipeline)
-[Evidencias](https://github.com/simonmartinezunisabana/DAYS-Integracion_continua/wiki/Evidencias)
-[Cobertura](https://github.com/simonmartinezunisabana/DAYS-Integracion_continua/wiki/Cobertura)
-[Rama protegida](https://github.com/simonmartinezunisabana/DAYS-Integracion_continua/wiki/Rama-protegida)
-[Reflexión final](https://github.com/simonmartinezunisabana/DAYS-Integracion_continua/wiki/Reflexi%C3%B3n-final)

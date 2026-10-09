@@ -3,7 +3,7 @@
 ## ¿Qué diferencia hay entre un pipeline en rojo por compilación, por pruebas fallidas y por cobertura?
 - **Por compilación:** el código no se puede ni construir (`cannot find symbol`). Falla en `testCompile`/`compile`; no se ejecuta ninguna prueba y no hay reporte de cobertura. Dice que algo **no existe o está mal escrito**.
 - **Por pruebas fallidas:** compila y las pruebas corren, pero alguna aserción no se cumple (`expected <3.0> but was <0.0>`). Falla en `test`. Dice que el código **existe pero se comporta mal**.
-- **Por cobertura:** compila y **todas las pruebas pasan**, pero JaCoCo `check` detecta que no hay suficiente código ejecutado por pruebas (`0.72 < 0.80`). Falla en `verify`. Dice que el código **no está suficientemente verificado**: no hay un error visible, hay una falta de cobertura.
+- **Por cobertura:** compila y **todas las pruebas pasan**, pero JaCoCo detecta que no hay suficiente código ejecutado por pruebas (`0.72 < 0.80`). Falla en `verify`. Dice que el código **no está suficientemente verificado**: no hay un error visible, hay una falta de cobertura.
 
 ## ¿Qué garantiza y qué no garantiza un 80 % de cobertura?
 **Garantiza** que al menos el 80 % de las líneas se ejecutan durante las pruebas, y evita que código nuevo entre sin ninguna prueba.
